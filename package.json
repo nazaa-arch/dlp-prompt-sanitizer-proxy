@@ -1,0 +1,11 @@
+{
+  "name": "dlp-prompt-sanitizer-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for ISO/IEC 27001:2022 A.8.12 DLP Prompt-Sanitizer Proxy",
+  "main": "ts/dist/index.js",
+  "types": "ts/dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "license": "MIT"
+}

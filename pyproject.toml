@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dlp-prompt-sanitizer-proxy"
+version = "0.1.0"
+description = "ISO/IEC 27001:2022 A.8.12 Data Leakage Prevention prompt-sanitizer proxy for safe LLM adoption."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+fastapi = ["fastapi>=0.110.0", "uvicorn>=0.29.0", "httpx>=0.27.0"]
+
+[project.scripts]
+dlp-proxy = "dlp_proxy.cli:main"
